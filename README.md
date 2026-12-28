@@ -4,6 +4,8 @@
 **Package:** `com.metacore.app`  
 **Version:** 1.0.0
 
+繁體中文版：[README.zh-Hant.md](README.zh-Hant.md)
+
 ## What this app does
 
 MetaCore-pro is a real-time exchange-rate utility for Android:
