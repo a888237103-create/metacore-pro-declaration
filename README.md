@@ -1,7 +1,7 @@
 # MetaCore-pro — App Declaration
 
 **App name:** MetaCore-pro  
-**Package:** `com.metacore.app`  
+**Package:** `com.tactdigital.metacorepro`  
 **Version:** 1.0.0
 
 繁體中文版：[README.zh-Hant.md](README.zh-Hant.md)

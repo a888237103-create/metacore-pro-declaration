@@ -1,7 +1,7 @@
 # MetaCore-pro — 應用聲明
 
 **應用名稱：** MetaCore-pro  
-**套件名稱：** `com.metacore.app`  
+**套件名稱：** `com.tactdigital.metacorepro`  
 **版本：** 1.0.0
 
 [English version](README.md)
